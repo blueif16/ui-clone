@@ -1,0 +1,6 @@
+{
+  "name": "website-replicator",
+  "description": "Capture and reconstruct website UI and animations through observation",
+  "version": "0.1.0",
+  "author": { "name": "Shiran" }
+}
